@@ -17,5 +17,5 @@
 (definition parent: (identifier) @type)
 (deletion name: (identifier) @type)
 
-(field name: (identifier) @property)
-(block name: (identifier) @property)
+(field name: (identifier) @attribute)
+(block name: (identifier) @attribute)
