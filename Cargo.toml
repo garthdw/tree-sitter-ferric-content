@@ -5,7 +5,7 @@ version = "0.1.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 build = "build.rs"
-include = ["build.rs", "grammar.js", "src/*", "src/tree_sitter/*"]
+include = ["build.rs", "grammar.js", "queries/*", "src/*", "src/tree_sitter/*"]
 
 [lib]
 path = "src/tree_sitter_ferric_content.rs"
