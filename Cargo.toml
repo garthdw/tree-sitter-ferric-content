@@ -1,0 +1,20 @@
+[package]
+name = "tree-sitter-ferric-content"
+description = "Tree-sitter grammar for ferric-oxide's content format (`.cfg`)"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+build = "build.rs"
+include = ["build.rs", "grammar.js", "src/*", "src/tree_sitter/*"]
+
+[lib]
+path = "src/tree_sitter_ferric_content.rs"
+
+[dependencies]
+tree-sitter-language = "0.1"
+
+[build-dependencies]
+cc = "1"
+
+[dev-dependencies]
+tree-sitter = "0.27"
